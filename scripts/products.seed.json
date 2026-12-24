@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "name": "The Most Wanted EDP Intense",
+    "brand": "Azzaro",
+    "category": "disenador",
+    "price": 110,
+    "image": "/assets/img/azzaro-most-wanted.jpg",
+    "description": "Fragancia intensa y especiada con notas dulces.",
+    "stock": 8
+  },
+  {
+    "id": "2",
+    "name": "Le Male Elixir",
+    "brand": "Jean Paul Gaultier",
+    "category": "disenador",
+    "price": 135,
+    "image": "/assets/img/le-male-elixir.jpg",
+    "description": "Perfume cálido y dulce con vainilla y lavanda.",
+    "stock": 6
+  },
+  {
+    "id": "3",
+    "name": "Stronger With You Intensely",
+    "brand": "Emporio Armani",
+    "category": "disenador",
+    "price": 120,
+    "image": "/assets/img/stronger-with-you.jpg",
+    "description": "Aroma envolvente con vainilla y notas ambaradas.",
+    "stock": 10
+  },
+  {
+    "id": "4",
+    "name": "Eros Flame",
+    "brand": "Versace",
+    "category": "disenador",
+    "price": 100,
+    "image": "/assets/img/eros-flame.jpg",
+    "description": "Fragancia vibrante con cítricos y especias.",
+    "stock": 7
+  },
+  {
+    "id": "5",
+    "name": "Y Eau de Parfum",
+    "brand": "Yves Saint Laurent",
+    "category": "disenador",
+    "price": 125,
+    "image": "/assets/img/ysl-y.jpg",
+    "description": "Perfume fresco, aromático y amaderado.",
+    "stock": 9
+  },
+  {
+    "id": "6",
+    "name": "Le Beau Le Parfum",
+    "brand": "Jean Paul Gaultier",
+    "category": "disenador",
+    "price": 130,
+    "image": "/assets/img/le-beau.jpg",
+    "description": "Fragancia tropical con coco y notas amaderadas.",
+    "stock": 5
+  },
+  {
+    "id": "7",
+    "name": "Khamrah",
+    "brand": "Lattafa",
+    "category": "arabe",
+    "price": 55,
+    "image": "/assets/img/khamrah.jpg",
+    "description": "Aroma dulce y especiado con canela y vainilla.",
+    "stock": 12
+  },
+  {
+    "id": "8",
+    "name": "9PM",
+    "brand": "Afnan",
+    "category": "arabe",
+    "price": 50,
+    "image": "/assets/img/afnan-9pm.jpg",
+    "description": "Fragancia dulce y afrutada ideal para la noche.",
+    "stock": 10
+  },
+  {
+    "id": "9",
+    "name": "Asad",
+    "brand": "Lattafa",
+    "category": "arabe",
+    "price": 45,
+    "image": "/assets/img/asad.jpg",
+    "description": "Perfume especiado con notas de vainilla y ámbar.",
+    "stock": 14
+  },
+  {
+    "id": "10",
+    "name": "Club de Nuit Intense Man",
+    "brand": "Armaf",
+    "category": "arabe",
+    "price": 65,
+    "image": "/assets/img/club-de-nuit.jpg",
+    "description": "Fragancia cítrica, ahumada y amaderada.",
+    "stock": 8
+  },
+  {
+    "id": "11",
+    "name": "Badee Al Oud Oud for Glory",
+    "brand": "Lattafa",
+    "category": "arabe",
+    "price": 55,
+    "image": "/assets/img/oud-for-glory.jpg",
+    "description": "Perfume profundo con oud y notas especiadas.",
+    "stock": 7
+  },
+  {
+    "id": "12",
+    "name": "Fakhar Black",
+    "brand": "Lattafa",
+    "category": "arabe",
+    "price": 45,
+    "image": "/assets/img/fakhar-black.jpg",
+    "description": "Fragancia fresca y aromática con fondo amaderado.",
+    "stock": 12
+  }
+]

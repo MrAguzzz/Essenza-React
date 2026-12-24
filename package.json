@@ -1,0 +1,28 @@
+{
+  "name": "essenza-react",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "seed": "node scripts/seed.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "firebase": "^13.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "firebase-admin": "^14.7.0",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
