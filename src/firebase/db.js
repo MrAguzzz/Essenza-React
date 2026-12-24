@@ -1,4 +1,4 @@
-import { collection, doc, getDoc, getDocs, query, where, runTransaction, serverTimestamp } from 'firebase/firestore'
+import { collection, doc, getDoc, getDocs, query, where, runTransaction, serverTimestamp } from 'firebase/firestore/lite'
 import { db, configError } from './config'
 import { calculateTotal } from '../utils/cart'
 
